@@ -1,17 +1,19 @@
-public static void main(String[] args) {
-    Scanner leia = new Scanner(System.in);
-    System.out.println("Hello World!");
-    IO.println("Teste");
-    String Java25 = IO.readln();
-    IO.println(Java25);
-    System.out.println(Java25);
-    String Java1 = leia.nextLine();
-    System.out.println(Java1);
-
-}
-/*
 void main() {
-    String saudacao = "Olá Mundo!";
-    IO.println(saudacao);
+    int ano = 2024;
+    int idade = 17;
+    double mensalidade = 1500.90;
+    char simbolo = '@';
+    char dinheiro = '$';
+    boolean Aprovado = true;
+    String aluno = "Gustavo";
+    String email = "gustavo.santos";
+    String gmail = "gmail.com";
+    //-------------------------
+    System.out.println("---ESCOLA---");
+    System.out.println("Aluno: " + aluno);
+    System.out.println("Idade: " + idade);
+    System.out.println("Matrícula: " + ano);
+    System.out.println("Email: " + email + simbolo + gmail);
+    System.out.println("Mensalidade: " + dinheiro + mensalidade);
+    System.out.println("Aprovado: " + Aprovado);
 }
-*/

@@ -12,6 +12,9 @@ public class Aritmetico {
         System.out.println(z);
         x = x >> 4;
         System.out.println(x);
-
+        System.out.println("cla ${x}");
+        IO.println(x);
+        int a;
+        a = 123;
     }
 }
