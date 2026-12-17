@@ -2,7 +2,10 @@
 
 ## Como declarar
 1. Declara o tipo de variável e dar um nome a variável
-2. Atribuir um valor a ela 
+2. Atribuir um valor a ela
+```Java
+tipoData variavelNome = valor;
+```
 ```Java
 int x = 123;
 int Pi = 3.14; //Erro pois número com vírgula não é int
