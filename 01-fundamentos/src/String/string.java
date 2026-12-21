@@ -12,5 +12,10 @@ public class string {
         String alfabeto = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
         System.out.println(alfabeto.indexOf("K")); //Onde fica o K
         System.out.println(alfabeto.charAt(7));
+        String a = "Eu ";
+        String b = "estou ";
+        String c = "bem";
+        String resultado = a.concat(b).concat(c);
+        System.out.println(resultado);
     }
 }
