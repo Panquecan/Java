@@ -1,4 +1,4 @@
-package String;
+package Variáveis.String;
 
 public class String_builder {
     void main(){
