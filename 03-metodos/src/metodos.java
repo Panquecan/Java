@@ -4,10 +4,8 @@ public class metodos {
     }
     static void media(int x, int y){
         double med = (x+y)/2;
-        System.out.println("A média entre "+ x +" e " + y + " é igual a " + med);
+        System.out.println("A média entre "+ x +" e " + y + " é igual a " + (int)med);
     }
-
-
     public static void main(String[] args) {
         cumprimento("João");
         cumprimento("Maria");
